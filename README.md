@@ -8,7 +8,6 @@ Chemistry is fun… until you have to memorize reaction mechanisms, molecular st
 
 So I built AI Chemist.
 
-This app lets you:
 
 Upload a chemical structure (drawn by hand, printed pages, textbook snapshots, etc.)
 
